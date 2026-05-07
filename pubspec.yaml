@@ -1,0 +1,42 @@
+name: store_project
+description: "Al-Shehab Store - Customer & Admin Project"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- مكتبات الفايربيس (الأساس) ---
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  firebase_storage: ^12.0.1
+
+  # --- تسجيل الدخول والحكايا ---
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.2.3
+
+  # --- إدارة حالة التطبيق (السلة) ---
+  provider: ^6.1.1
+
+  # --- التعامل مع الصور والكاميرا ---
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1  # مهم جداً لعرض صور المنتجات في الموبايل بسلاسة
+
+  # --- واجهة المستخدم ---
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0 # أيقونات إضافية مثل شعار جوجل
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
